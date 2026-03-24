@@ -1,0 +1,11 @@
+## 주요 주제
+- LangGraph Multi-agent
+
+## 교안 소스
+- GitHub : https://github.com/yoju-lab/koreatech_langgraph_multiagent
+- Docker compose : https://codeindocker.com/comodules/read/6860bb278602cc0e94a1bb05
+
+## 교재 슬라이드
+- LangGraph 챗봇에서 도구 사용하기 : https://mjpvdouj.gensparkspace.com/
+- LangGraph 챗봇에 메모리 추가하기 : https://ibnsgyqo.gensparkspace.com/
+- LangGraph 챗봇에 사람의 개입 통합하기 : https://budxxgas.gensparkspace.com/
