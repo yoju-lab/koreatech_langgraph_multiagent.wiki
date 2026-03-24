@@ -1,6 +1,6 @@
 ## 주요 주제
 - LangGraph Multi-agent
-
+- 주요 회차 : https://www.lectomate.com/lessonplans/view/69c22f117a839d7388878ee0
 ## 교안 소스
 - GitHub : https://github.com/yoju-lab/koreatech_langgraph_multiagent
 - Docker compose : https://codeindocker.com/comodules/read/6860bb278602cc0e94a1bb05
