@@ -1,3 +1,5 @@
+- [강의 방향성과 주요 이력](https://docs.google.com/presentation/d/1jr7uUYWCyLvutlk6W5XddQ5Es9XdAGYcnAEW-fvr8PY/edit?usp=sharing)
+
 ## 주요 과정
 - 주제 : LangGraph Multi-agent
 - 주요 회차 : https://www.lectomate.com/lessonplans/view/69c22f117a839d7388878ee0
